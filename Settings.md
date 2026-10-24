@@ -2,6 +2,8 @@
 
 Everything configurable is in the Settings tab. Open it with `/wba settings`.
 
+![Settings](images/09-Settings.png)
+
 ## Automation
 
 | Option | What it does |
