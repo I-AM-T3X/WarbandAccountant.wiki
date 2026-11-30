@@ -11,6 +11,7 @@ Everything configurable is in the Settings tab. Open it with `/wba settings`.
 | Auto-deposit excess gold to Warband Bank | Deposit anything above a character's target. On by default. |
 | Auto-withdraw gold deficit from Warband Bank | Withdraw to bring a short character up to target. On by default. |
 | Require confirmation before transfers | Ask before each transfer instead of acting automatically. |
+| Mail excess gold to | The collector character for [[Mailing Excess Gold]]. Leave it on None to turn the feature off. |
 
 ## Display
 

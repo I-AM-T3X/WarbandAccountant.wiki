@@ -14,6 +14,7 @@
 - [[Gold History]]
 - [[Token Graph and History]]
 - [[Guild Banks]]
+- [[Mailing Excess Gold]]
 - [[Settings]]
 
 **Reference**
